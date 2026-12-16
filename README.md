@@ -2,7 +2,7 @@
 
 Aspiring web developer from **Khulna, Bangladesh** 🇧🇩 — an HSC student who learns by building practical digital projects.
 
-🌐 **Portfolio:** [mahinsheikh.mh-apo.com](http://mahinsheikh.mh-apo.com)
+🌐 **Portfolio:** [mahinsheikh.mh-apo.com](https://mahinsheikh.mh-apo.com)
 
 ### 🔭 What I'm into
 
