@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Mahin Sheikh 👋
 
-<!--
-**rjhut/rjhut** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring web developer from **Khulna, Bangladesh** 🇧🇩 — an HSC student who learns by building practical digital projects.
 
-Here are some ideas to get you started:
+🌐 **Portfolio:** [mahinsheikh.mh-apo.com](http://mahinsheikh.mh-apo.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 What I'm into
+
+- 💻 **Web development** — modern, clean and minimal websites and web apps
+- ☁️ **Cloudflare & cloud** — Workers, edge computing and cloud technologies
+- 🤖 **AI & automation** — AI tools and APIs that automate real tasks
+- 🔌 **APIs** — connecting services and understanding how software talks to software
+- 🎨 **UI/UX** — professional interfaces that are simple and easy to use
+- 📱 **Android & internet tech** — computers, Android and how the internet works
+
+### 🎯 Right now
+
+- 📚 Improving my programming and software engineering skills alongside my HSC studies
+- 🛠️ Building small, practical projects with web, cloud and automation tools
+- 🚀 Goal: become a strong web developer and ship products people actually use
+
+---
+
+*Languages: Bengali · English — based in Khulna, Bangladesh.*
